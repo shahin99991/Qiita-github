@@ -1,0 +1,52 @@
+# TEMPORARY: publish only one article, because `qiita publish --all` fails on legacy articles in public/.
+# Restore the original (increments/qiita-cli/actions/publish@v1) after cleaning up those articles.
+name: Publish articles
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Article slug under public/ (without .md)"
+        required: false
+        default: "vscode-1-147-model-routers"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  SLUG: ${{ github.event.inputs.slug || 'vscode-1-147-model-routers' }}
+
+jobs:
+  publish_articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install qiita-cli
+        run: npm install -g @qiita/qiita-cli@v1.13.0
+      - name: Publish one article
+        run: qiita publish "$SLUG" --root .
+        env:
+          QIITA_TOKEN: ${{ secrets.QIITA_TOKEN }}
+      - name: Commit and push diff
+        run: |
+          git add public/*
+          if ! git diff --staged --exit-code --quiet; then
+            git config --global user.name 'github-actions[bot]'
+            git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Updated by qiita-cli"
+            git push
+          fi
