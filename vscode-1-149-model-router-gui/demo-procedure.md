@@ -22,6 +22,7 @@
 
 | ファイル名 | 元のスクショ（撮影時刻） | 内容 | 記事内の位置 |
 | ---------- | ------------------------ | ---- | ------------ |
+| `demo-01-enable-setting.png` | 19:46:36 | 設定エディタで `chat.copilot.modelRouter.enabled` を検索してオン（赤枠） | 作る 0 |
 | `demo-02-manage-language-models.png` | 19:47:44 | コマンドパレットで `Chat: Manage Language Models`（赤枠） | 作る 1 |
 | `demo-02b-model-routers-tab.png` | 19:48:06 | Language Models 画面。Model Routers タブ（赤枠） | 作る 1 |
 | `demo-03-model-routers-list.png` | 19:48:18 | Model Routers タブの一覧（過去のルーターも並んでいる） | 作る 1 |

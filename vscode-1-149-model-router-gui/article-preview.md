@@ -128,6 +128,10 @@ routes:
 
 ドキュメントには、**Copilot** のチャット（Chat ビューか Agents ウィンドウ）を開いてから進める、と書かれています。Local harness など別の harness のセッションでは、ルーターは出てきません。
 
+設定エディタで `chat.copilot.modelRouter.enabled` を検索すると、1件だけ出てきます。説明には「Copilot in Agent Host sessions offers each model router in `~/.agents/model-routers/` as a model.」とあって、ルーターが**モデルの1つとして**ピッカーに並ぶ、という意味です。`Preview` と `Advanced` のラベルが付いていて、`(Applies to all profiles)` なので、プロファイルを切り替えても有効のままです。
+
+![設定エディタで chat.copilot.modelRouter.enabled を検索してチェックを入れた画面](./images/demo-01-enable-setting.png)
+
 ### 1. Model Routers タブを開く
 
 開き方は2通りあります。
