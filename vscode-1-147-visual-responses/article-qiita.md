@@ -1,5 +1,7 @@
 ---
-title: エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up を整理した
+title: >-
+  エージェントの返答を「見て分かる」形で受け取る：VS Code の /html-preview と /vscode-ui、画面添付と Mark Up
+  を整理した
 tags:
   - VSCode
   - GitHubCopilot
@@ -7,8 +9,8 @@ tags:
   - GitHub
   - 生成AI
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-05T21:25:43+09:00'
+id: 2719c0039c4e947cf05d
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
