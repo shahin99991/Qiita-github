@@ -1,14 +1,16 @@
 ---
-title: 【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか
+title: >-
+  【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review
+  課金・モデルルール廃止ほか
 tags:
   - GitHub
   - GitHubActions
   - GitHubCopilot
-  - セキュリティ
-  - DevOps
+  - Security
+  - devops
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-06T20:08:12+09:00'
+id: 5a80b542d256cc2f0bae
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
