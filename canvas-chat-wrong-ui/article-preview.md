@@ -14,7 +14,7 @@ tags:
   - AIエージェント
   - GitHub
 private: false
-updated_at: '2026-12-07T20:12:54+09:00'
+updated_at: '2026-12-07T20:34:33+09:00'
 id: 38c3709c05ae7ab3adb1
 organization_url_name: mspjp
 slide: false
