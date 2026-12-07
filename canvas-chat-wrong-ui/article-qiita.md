@@ -9,7 +9,7 @@ tags:
   - AIエージェント
   - GitHub
 private: false
-updated_at: '2026-12-08T05:18:33+09:00'
+updated_at: '2026-12-08T05:23:59+09:00'
 id: 38c3709c05ae7ab3adb1
 organization_url_name: mspjp
 slide: false
@@ -53,7 +53,7 @@ GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/g
 
 > Stop asking GPT-5.6 Sol Max to "stage and commit".
 
-「stage and commit」のような操作を、毎回エージェントに頼むのはやめよう、という呼びかけです。ちなみに僕は、長いタスクを自律的にやらせるときは完全にエージェントに任せていますが、細かい変更や小規模なタスクでの Git 操作は、VS Code の標準機能の Source Control や GitLens などで済ませています（たまにめんどくさいときは、チャットで任せています(-_-;)笑）。なので、この指摘は自分の悩みというより、「ブログの言っていることを、実際に手を動かして確かめてみたい」という動機で読みました。
+「stage and commit」のような操作を、毎回エージェントに頼むのはやめよう、という呼びかけです。ちなみに私は、長いタスクを自律的にやらせるときは完全にエージェントに任せていますが、細かい変更や小規模なタスクでの Git 操作は、VS Code の標準機能の Source Control や GitLens などで済ませています（たまにめんどくさいときは、チャットで任せています(-_-;)笑）。なので、この指摘は自分の悩みというより、「ブログの言っていることを、実際に手を動かして確かめてみたい」という動機で読みました。
 
 この記事は、**ブログの流れに沿って、書かれている例を VS Code で作ってみる**記事です。ブログの要点を整理しつつ、Connect 4、「stage and commit」のボタン化、SQLite ビューアの 3 つを、実際に作って動かします。
 
@@ -125,7 +125,7 @@ GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/g
 
 > When chat is the primary interface, it encourages you to use the agent to do everything. This is often just a pure waste of tokens. It's almost always better to have the agent build a tool where all future interactions are free vs treating the agent itself as the tool.
 
-日本語にすると、こんな意味です（要約・意訳は僕によるものです）。
+日本語にすると、こんな意味です（要約・意訳は私によるものです）。
 
 > チャットが主役だと、何でもエージェントにやらせたくなる。それは多くの場合、トークンの無駄になる。エージェントに**ツールを作らせて**、以降の操作をタダにするほうがいい。
 
@@ -164,7 +164,7 @@ Create a new canvas that uses the Connect 4 game to demonstrate the ability for 
 
 ![/create-canvas で Connect 4 の Canvas を依頼して、作成が終わったチャット画面（赤枠が完了報告）](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/canvas-chat-wrong-ui/images/demo-01-connect4-prompt.png)
 
-Canvas を開くと、チャットの横に盤面が出ます。僕は先手の赤で、いちばん左の列に置きました。
+Canvas を開くと、チャットの横に盤面が出ます。私は先手の赤で、いちばん左の列に置きました。
 
 ![チャットの横に開いた Connect 4 の Canvas（盤面を手で操作できる状態）](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/canvas-chat-wrong-ui/images/demo-02-connect4-board.png)
 
@@ -250,7 +250,7 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 
 ![SQLite ビューアの Canvas（テーブル一覧、SQL 入力欄、結果の表）。ファイルパスの一部はぼかしています](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/canvas-chat-wrong-ui/images/demo-06-sqlite-viewer.png)
 
-「読み取り専用」にしておくと、うっかり `DELETE` を流す事故を防げます。生成時の確認では、DB を読み取り専用で開き、実行前に単一の `SELECT` / `WITH` 文だけを通すチェックもかけていて、`DELETE FROM articles` は拒否されたと報告されていました（僕自身は、この拒否の画面までは撮っていません）。ブログでも、この SQLite の Canvas は**一発で作れた**と書かれています。僕の環境でも、1 回の指示でそのまま動きました。
+「読み取り専用」にしておくと、うっかり `DELETE` を流す事故を防げます。生成時の確認では、DB を読み取り専用で開き、実行前に単一の `SELECT` / `WITH` 文だけを通すチェックもかけていて、`DELETE FROM articles` は拒否されたと報告されていました（私自身は、この拒否の画面までは撮っていません）。ブログでも、この SQLite の Canvas は**一発で作れた**と書かれています。私の環境でも、1 回の指示でそのまま動きました。
 
 ## ワークフロー全体を Canvas にする
 
@@ -260,13 +260,13 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 
 筆者のプロセスは、リサーチ → プロトタイプ → 計画 → 実装 → 反復 → 仕上げ、の 6 ステップだそうです。ただ、毎回キーボードの前にいる必要はなくて、**エージェントが進められるところは任せて、レビューが必要なときだけ人が呼ばれる**ようにしたい。そのための Canvas を作って、動画で紹介しています（[YouTube](https://www.youtube.com/watch?v=wuNpyX20MmA)）。
 
-なお、上の図のどこで人が承認するか（計画と仕上げ）は、僕のイメージで描いた例です。ブログでは、この Canvas を「GitHub Issue を状態の保存先にして、決まった手順で進める調整役がいて、人の承認ポイントを組み込んだもの」と説明しています。
+なお、上の図のどこで人が承認するか（計画と仕上げ）は、私のイメージで描いた例です。ブログでは、この Canvas を「GitHub Issue を状態の保存先にして、決まった手順で進める調整役がいて、人の承認ポイントを組み込んだもの」と説明しています。
 
 ブログでも触れられていますが、これは**作り込みに丸一日かかった**そうです。ここは気軽にまねするというより、「チャットの外に出ると、ここまでできるんだな」と知っておく感じがちょうどいいと思いました。
 
 ## 実務で使えそうな場面
 
-ブログの例は Connect 4 や SQLite など、軽いものが中心です。「仕事で使うとしたら、どんな場面？」という疑問も湧くので、まず公式が挙げている例を見て、そのあとで僕が「使えそう」と思った場面を足します。
+ブログの例は Connect 4 や SQLite など、軽いものが中心です。「仕事で使うとしたら、どんな場面？」という疑問も湧くので、まず公式が挙げている例を見て、そのあとで私が「使えそう」と思った場面を足します。
 
 ### 公式が挙げている例
 
@@ -289,9 +289,9 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 
 また、ブログ「[How canvases make agentic workflows visible, steerable, and cost-efficient](https://github.blog/ai-and-ml/github-copilot/how-canvases-make-agentic-workflows-visible-steerable-and-cost-efficient/)」では、Site Studio や Java Modernization Studio のような、**複数ステップの作業を画面に出して、人の承認ポイントを入れる**使い方が紹介されています。
 
-### 僕が「これは使えそう」と思った場面
+### 私が「これは使えそう」と思った場面
 
-ここからは、今回の 3 つのデモと、公式の例を見て、**僕が実務で使えそうだと思った場面**です。まだ実際には試していないものが多いので、あくまでアイデアとして読んでください。
+ここからは、今回の 3 つのデモと、公式の例を見て、**私が実務で使えそうだと思った場面**です。まだ実際には試していないものが多いので、あくまでアイデアとして読んでください。
 
 | 場面 | Canvas にするもの | 根拠にしたデモ・例 |
 | --- | --- | --- |
@@ -301,11 +301,11 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 | チームへの共有 | `.github/extensions/` に入れて、リポジトリごと配る | 保存先のスコープ（リポジトリ / ユーザー）の違い |
 | 判断が必要な自動化 | 進捗と承認ゲートを 1 画面に出して、人は判断のところだけ見る | ブログ後半のワークフローの例 |
 
-一例として、僕は前の記事（[VS Code に Canvas が来た](https://qiita.com/shahin99991/items/81e6a6737b2254bdc6ed)）で、記事のネタ・執筆中・レビュー・公開済みを並べた**カンバン Canvas**（`.github/extensions/qiita-article-board/`）を作って、このリポジトリに入れています。エージェントが記事のカードを足して、僕が手でレーンを動かせるので、「同じものを人とエージェントの両方が触る」というのが、一番実感しやすい使い方でした。
+一例として、私は前の記事（[VS Code に Canvas が来た](https://qiita.com/shahin99991/items/81e6a6737b2254bdc6ed)）で、記事のネタ・執筆中・レビュー・公開済みを並べた**カンバン Canvas**（`.github/extensions/qiita-article-board/`）を作って、このリポジトリに入れています。エージェントが記事のカードを足して、私が手でレーンを動かせるので、「同じものを人とエージェントの両方が触る」というのが、一番実感しやすい使い方でした。
 
 ### 作る前に確認する 3 つの質問
 
-作ると決める前に、僕は次の 3 つを自分に聞くようにしています。
+作ると決める前に、私は次の 3 つを自分に聞くようにしています。
 
 1. **何度も繰り返す操作か？** 作成には 47〜63 クレジットかかったので、1〜2 回しかやらないなら、チャットのほうが安いです
 2. **状態を見ながら操作したいか？** 一覧・進捗・差分のように、「見る」ことが大事な作業は向いています
@@ -315,7 +315,7 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 
 ## 向いている場面、向いていない場面
 
-ブログの内容をもとに、僕が整理した表です（ブログ自体に、この表があるわけではありません）。
+ブログの内容をもとに、私が整理した表です（ブログ自体に、この表があるわけではありません）。
 
 | 場面 | チャット | Canvas |
 | --- | --- | --- |
