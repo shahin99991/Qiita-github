@@ -9,7 +9,7 @@ tags:
   - AIエージェント
   - GitHub
 private: false
-updated_at: '2026-12-07T20:08:35+09:00'
+updated_at: '2026-12-07T20:12:54+09:00'
 id: 38c3709c05ae7ab3adb1
 organization_url_name: mspjp
 slide: false
@@ -53,7 +53,7 @@ GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/g
 
 > Stop asking GPT-5.6 Sol Max to "stage and commit".
 
-「stage and commit」のような操作を、毎回エージェントに頼むのはやめよう、という呼びかけです。ちなみに僕は、Git の操作は普段 VS Code の Source Control で済ませています。なので、この指摘は自分の悩みというより、**「ブログの言っていることを、実際に手を動かして確かめてみたい」**という動機で読みました。
+「stage and commit」のような操作を、毎回エージェントに頼むのはやめよう、という呼びかけです。ちなみに僕は、Git の操作は普段 VS Code の Source Control で済ませています。なので、この指摘は自分の悩みというより、「ブログの言っていることを、実際に手を動かして確かめてみたい」という動機で読みました。
 
 この記事は、**ブログの流れに沿って、書かれている例を VS Code で作ってみる**記事です。ブログの要点を整理しつつ、Connect 4、「stage and commit」のボタン化、SQLite ビューアの 3 つを、実際に作って動かします。
 
@@ -63,12 +63,13 @@ GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/g
 - Canvas が「小さなフルスタックアプリ」と呼ばれる理由
 - 「毎回頼む」を「一度作る」に変える考え方と、損得の測り方
 - ブログの例を VS Code で再現した 3 つのデモ（Connect 4、Git 操作パネル、SQLite ビューア）と、その実測値
+- 公式が挙げている Canvas の活用例と、実務で使えそうな場面
 
 :::note warn
 この記事は、ブログの内容を日本語で整理して、自分の環境（2026年12月7日時点の VS Code）で試した記録です。ブログで紹介されている画面は「GitHub Copilot アプリ」のものです。VS Code では、Canvases は Copilot ハーネスのセッションで使える機能（1.142 時点では Preview、設定 `chat.canvases.enabled` を ON）として案内されています。バージョンによって仕様が変わる可能性があるので、実際に試す前に[公式ドキュメント](https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)も見てください。
 :::
 
-## TL;DR（ここだけ読めばOK）
+## TL;DR
 
 ![チャットだけの作業から、Canvas で自分専用の UI を作る流れを示した概要図](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/canvas-chat-wrong-ui/images/img-00-tldr-overview.png)
 
@@ -262,6 +263,55 @@ Canvas の作成は、Connect 4 が 60.2、Git パネルが 63、SQLite ビュ�
 なお、上の図のどこで人が承認するか（計画と仕上げ）は、僕のイメージで描いた例です。ブログでは、この Canvas を「GitHub Issue を状態の保存先にして、決まった手順で進める調整役がいて、人の承認ポイントを組み込んだもの」と説明しています。
 
 ブログでも触れられていますが、これは**作り込みに丸一日かかった**そうです。ここは気軽にまねするというより、「チャットの外に出ると、ここまでできるんだな」と知っておく感じがちょうどいいと思いました。
+
+## 実務で使えそうな場面
+
+ブログの例は Connect 4 や SQLite など、軽いものが中心です。「仕事で使うとしたら、どんな場面？」という疑問も湧くので、まず公式が挙げている例を見て、そのあとで僕が「使えそう」と思った場面を足します。
+
+### 公式が挙げている例
+
+[How to build interactive experiences with canvases](https://github.blog/ai-and-ml/github-copilot/how-to-build-interactive-experiences-with-canvases/)（GitHub Blog、2026-07-21）には、プロンプトつきで 5 つの例が載っています。
+
+| 例 | やること | 実務での使いどころ |
+| --- | --- | --- |
+| Issue triage helper | リポジトリの Issue をカード形式で 1 枚ずつ出して、右にスワイプで採用、左で却下 | 溜まった Issue / PR の仕分け |
+| Interactive codebase diagram | コードの構造を、ホバー・ドラッグ・絞り込みできる図にする | 新しく入った人のオンボーディング、改修前の影響範囲の把握 |
+| Sessions worktree view | 全セッションと git worktree を一覧にして、使用中か放置かを示し、ボタンで掃除する | エージェントを並行で動かしたあとの後片付け |
+| Agent prompt coach | 過去のプロンプトを分析して、足りない文脈や誤字を指摘する | チームでのプロンプトの質の底上げ |
+| Knowledge finder | Slack / Teams / メール / ドキュメントを横断して、あるファイルや話題に詳しい人を探す | 「これ、誰に聞けばいい？」の解消 |
+
+[公式ドキュメント](https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)にも、次のような用途が並んでいます。
+
+- エージェントとカードを追加・移動できる**カンバンボード**
+- リポジトリの課題を要約する **Issue トリアージボード**
+- 1 日の予定、優先する Issue / PR、エージェントセッションの起動と監視を 1 画面にまとめる **Markdown Canvas**
+- GitHub security 拡張の、**コードスキャンのアラートを見て修正する Canvas**
+
+また、ブログ「[How canvases make agentic workflows visible, steerable, and cost-efficient](https://github.blog/ai-and-ml/github-copilot/how-canvases-make-agentic-workflows-visible-steerable-and-cost-efficient/)」では、Site Studio や Java Modernization Studio のような、**複数ステップの作業を画面に出して、人の承認ポイントを入れる**使い方が紹介されています。
+
+### 僕が「これは使えそう」と思った場面
+
+ここからは、今回の 3 つのデモと、公式の例を見て、**僕が実務で使えそうだと思った場面**です。まだ実際には試していないものが多いので、あくまでアイデアとして読んでください。
+
+| 場面 | Canvas にするもの | 根拠にしたデモ・例 |
+| --- | --- | --- |
+| リリース前の確認 | チェック項目の一覧と、担当・完了の状態。エージェントは `get_status`、人はボタンで完了にする | デモ 2 のパネルの形（状態を見せて、ボタンで進める）。公式 Docs の例にも release checklist が出てくる |
+| 本番に近い DB の調査 | 読み取り専用の SQL ビューア。`SELECT` だけを通す | デモ 3。うっかり更新する事故を、画面の設計で防げる |
+| 毎週やる定型の確認 | 同じ画面を開いて、ボタンを押すだけで結果が出る | ブログの「繰り返す操作は、ツールにすればタダ」の考え方 |
+| チームへの共有 | `.github/extensions/` に入れて、リポジトリごと配る | 保存先のスコープ（リポジトリ / ユーザー）の違い |
+| 判断が必要な自動化 | 進捗と承認ゲートを 1 画面に出して、人は判断のところだけ見る | ブログ後半のワークフローの例 |
+
+一例として、僕は前の記事（[VS Code に Canvas が来た](https://qiita.com/shahin99991/items/81e6a6737b2254bdc6ed)）で、記事のネタ・執筆中・レビュー・公開済みを並べた**カンバン Canvas**（`.github/extensions/qiita-article-board/`）を作って、このリポジトリに入れています。エージェントが記事のカードを足して、僕が手でレーンを動かせるので、「同じものを人とエージェントの両方が触る」というのが、一番実感しやすい使い方でした。
+
+### 作る前に確認する 3 つの質問
+
+作ると決める前に、僕は次の 3 つを自分に聞くようにしています。
+
+1. **何度も繰り返す操作か？** 作成には 47〜63 クレジットかかったので、1〜2 回しかやらないなら、チャットのほうが安いです
+2. **状態を見ながら操作したいか？** 一覧・進捗・差分のように、「見る」ことが大事な作業は向いています
+3. **人とエージェントの両方が触るか？** 片方だけなら、普通のツールや CLI で足りることも多いです
+
+3 つのうち 2 つ以上が「はい」なら、Canvas にする価値がありそうです。逆に、全部「いいえ」なら、チャットか既存のツールのままで十分だと思います。
 
 ## 向いている場面、向いていない場面
 
