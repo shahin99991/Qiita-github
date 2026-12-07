@@ -1,11 +1,21 @@
 ---
-title: "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた"
+title: >-
+  チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas
+  で自作ツールを作ってみた
 tags:
   - GitHubCopilot
   - VSCode
-  - Canvas
+  - canvas
   - AIエージェント
   - GitHub
+private: false
+updated_at: '2026-12-07T20:08:35+09:00'
+id: 38c3709c05ae7ab3adb1
+organization_url_name: mspjp
+slide: false
+ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 <!--

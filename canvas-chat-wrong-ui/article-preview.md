@@ -4,13 +4,23 @@
 <details><summary>Qiita の frontmatter</summary>
 
 ```yaml
-title: "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた"
+title: >-
+  チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas
+  で自作ツールを作ってみた
 tags:
   - GitHubCopilot
   - VSCode
-  - Canvas
+  - canvas
   - AIエージェント
   - GitHub
+private: false
+updated_at: '2026-12-07T20:08:35+09:00'
+id: 38c3709c05ae7ab3adb1
+organization_url_name: mspjp
+slide: false
+ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ```
 
 </details>
@@ -35,12 +45,14 @@ tags:
 ## はじめに
 
 こんにちは！一人アドカレ７日目のロホマン シャヒンです！
-この記事は、[VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/vscode-copilot-github-devops)の７日目です。
+この記事は、次の2つの Advent Calendar 2026 の７日目です。
+
+- [VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/vscode-copilot-github-devops)
+- [GitHub Copilot Advent Calendar 2026](https://qiita.com/advent-calendar/2026/github-copilot)
 
 > 📝 **note**
 > この記事が少しでも参考になったら、**ぜひいいね・共有**をお願いします。
 > 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！
-> また、年内に X のフォロワー 1,500 人を目指しています！よければ [@code_shahin](https://x.com/code_shahin) のフォローもお願いします。
 
 GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui/)」（Burke Holland さん、2026-09-24）という記事が出ています。タイトルどおり、「チャットって、たいていの場面で最適な UI じゃないよね？」という話です。
 
@@ -58,8 +70,6 @@ GitHub Blog に、「[When chat is the wrong UI](https://github.blog/ai-and-ml/g
 - Canvas が「小さなフルスタックアプリ」と呼ばれる理由
 - 「毎回頼む」を「一度作る」に変える考え方と、損得の測り方
 - ブログの例を VS Code で再現した 3 つのデモ（Connect 4、Git 操作パネル、SQLite ビューア）と、その実測値
-
-対象は、GitHub Copilot のエージェントを使っていて、Canvas は名前だけ知っている、という方です。
 
 > ⚠️ **note**
 > この記事は、ブログの内容を日本語で整理して、自分の環境（2026年12月7日時点の VS Code）で試した記録です。ブログで紹介されている画面は「GitHub Copilot アプリ」のものです。VS Code では、Canvases は Copilot ハーネスのセッションで使える機能（1.142 時点では Preview、設定 `chat.canvases.enabled` を ON）として案内されています。バージョンによって仕様が変わる可能性があるので、実際に試す前に[公式ドキュメント](https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)も見てください。
