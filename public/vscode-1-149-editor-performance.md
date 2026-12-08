@@ -7,7 +7,7 @@ tags:
   - Rust
   - GPU
 private: false
-updated_at: '2026-12-08T19:41:42+09:00'
+updated_at: '2026-12-08T19:55:34+09:00'
 id: e55faa315d644e9f0491
 organization_url_name: mspjp
 slide: false
@@ -51,8 +51,6 @@ agreed_posting_campaign_term: false
 コードの色付けは、[vscode-textmate](https://github.com/microsoft/vscode-textmate) が TextMate 文法の正規表現（Oniguruma）を回して行っています。1.149 では、この Rust ポートを WebAssembly にした版を選べます。
 
 ![従来の JavaScript 版と、新しい WebAssembly 版のハイライト処理を並べた図](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-149-editor-performance/images/img-01-textmate-wasm.png)
-
-*解説図は GPT Image 2.5 の画像生成ツールで作成しました。*
 
 ### 公式の測定
 
@@ -109,8 +107,6 @@ agreed_posting_campaign_term: false
 
 ![DOM 描画と GPU 描画の違いを左右に並べた図](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-149-editor-performance/images/img-02-dom-vs-gpu.png)
 
-*解説図は GPT Image 2.5 の画像生成ツールで作成しました。*
-
 ### 公式の測定
 
 最初に、公式はこう断っています。**普通のファイルでは、体感は変わりません。** DOM 描画は元から速くて、公式の動画でもどちらも 120 fps です。変わるのは、1フレームあたりの仕事量です。測定は MacBook Pro（M5 Pro / 120 Hz）です。
@@ -161,8 +157,6 @@ GPU 描画は、リリース直後に microsoft/vscode の Issue でいろいろ
 ## どっちから試す？
 
 ![重さの原因から、どの設定を試すかを選ぶ判断フロー図](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-149-editor-performance/images/img-03-decision-flow.png)
-
-*解説図は GPT Image 2.5 の画像生成ツールで作成しました。*
 
 - 大きいファイルで、色が付くまでが遅い → `editor.textMateWebAssembly`
 - 1行が長いファイルのスクロールが重い → `editor.experimentalGpuAcceleration`
