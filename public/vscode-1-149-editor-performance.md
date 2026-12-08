@@ -7,7 +7,7 @@ tags:
   - Rust
   - GPU
 private: false
-updated_at: '2026-12-08T19:38:45+09:00'
+updated_at: '2026-12-08T19:41:42+09:00'
 id: e55faa315d644e9f0491
 organization_url_name: mspjp
 slide: false
@@ -175,6 +175,12 @@ GPU 描画は、リリース直後に microsoft/vscode の Issue でいろいろ
   "editor.experimentalGpuAcceleration": "off"
 }
 ```
+
+### それでも重いときは、まず「測る」
+
+今回の2つは、エディタ本体の中身を速くする設定です。でも「VS Code が重い」原因は、拡張機能やファイル監視、TypeScript の読み込みにあることも多いんですよね。
+
+そんなときは、先日書いた [海外で話題！「VS Codeが重い」を軽くする方法。まず測って、効く順に削る（2026年11月版）](https://qiita.com/shahin0809/items/46b64d3f76c9a4440298) が使えます。Process Explorer で重いプロセスを見つけて、拡張機能を Extension Bisect で絞り込む流れを、私の WSL 環境で実際に測りながらまとめました（`extension-host` が 724 MB あった、というところからスタートしています）。「原因を特定してから、新しい設定を試す」の順番だと、今回の設定の効果も見えやすくなると思います。
 
 ## まとめ
 
