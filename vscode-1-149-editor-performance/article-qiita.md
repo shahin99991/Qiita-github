@@ -31,7 +31,7 @@ agreed_posting_campaign_term: false
 - `editor.textMateWebAssembly`: シンタックスハイライトを WebAssembly 版にする
 - `editor.experimentalGpuAcceleration`: エディタの描画を DOM ではなく GPU にする
 
-この記事では、設定のしかたと、**公式が出している測定結果**をコンパクトにまとめます。ハイライトのほうは、私の環境で実際に有効になったところまで確認しました。
+この記事では、設定のしかたと、**公式が出している測定結果**をコンパクトにまとめます。2つとも、私の環境で設定を有効にするところまで試しました。
 
 :::note warn
 どちらも Experimental なので、設定名や挙動は今後変わるかもしれません。2026年12月8日に、公式リリースノートと microsoft/vscode の情報を確認して書いています（VS Code 1.149.0）。
@@ -125,7 +125,17 @@ agreed_posting_campaign_term: false
 
 下の2行は、フォント 10 px の画面に、空白の表示・ブラケットのガイド・インレイヒント・数千件の検索ヒットを全部重ねた条件です。描くものが多いほど差が開く、というのが公式の説明でした。ちなみに、スクロールバーをドラッグして毎フレーム新しい画面を出すときだけは、GPU 描画のほうが GPU 時間を多く使うとも書かれています。
 
-### 有効にする
+### 有効にしてみた
+
+設定画面で `editor.experimentalGpuAcceleration` を検索すると、`off`（既定）・`on`・`editorView` の3つから選べます。`on` を選びます。
+
+![editor.experimentalGpuAcceleration のドロップダウンで on を選ぶ画面](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-149-editor-performance/images/demo-06-gpu-setting-options.png)
+
+![editor.experimentalGpuAcceleration が on になった画面](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-149-editor-performance/images/demo-07-gpu-setting-on.png)
+
+ちなみに、この設定で検索すると、Glyph Cache・Incremental Rendering・Overscan という `editorView` 向けの関連設定も並んで出てきました。リリースノートには出てこない設定ですが、どんどん調整できる土台が育っている感じがして、ちょっとワクワクします。
+
+`settings.json` なら、こう書くだけです。
 
 ```json:settings.json
 {
