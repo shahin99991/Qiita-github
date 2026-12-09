@@ -72,6 +72,10 @@ Agents ウィンドウの1つのセッションに、複数のローカルフォ
 - **New Worktree for All Folders** で、Git リポジトリ全部に先に worktree を作れる
 - **Open in Agents / Open in Editor** で、エディタ窓と行き来できる
 
+設定画面で `sessions.workspaces.enabled` を検索すると、説明文に「Working in several folders in a session does not need workspaces.（セッションで複数フォルダーを扱うだけなら、ワークスペースは要らない）」とありました。公式の説明どおり、**フォルダーを足すだけなら、この設定はオフでOK**です。同じ検索で、Inbox モードでワークスペースと環境のフィルターを出す `sessions.list.inboxWorkspacesFilter.enabled`（Experimental）も出てきました。
+
+![設定画面で sessions.workspaces.enabled を検索した画面。Experimental のチェックボックスが赤枠で示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-release-summary/images/setting-02-sessions-workspaces.png)
+
 落とし穴は1つあります。`AGENTS.md` や `.github/copilot-instructions.md` は、**既定フォルダーからしか読み込まれません**。「全部のリポジトリの指示ファイルが効く」わけではないので、注意です。これは、Claude Code や Codex も似た設計で、複数リポジトリの指示が衝突したときに優先順位が決まらないからだと思います。詳しい手順と他ツールとの比較は、別の記事で書く予定です。
 
 ### 再起動後のセッション再開
@@ -79,8 +83,13 @@ Agents ウィンドウの1つのセッションに、複数のローカルフォ
 `chat.agentHost.resumeSessionsAfterRestart` が追加されました。VS Code が再起動したとき（更新など）に、動いていたローカルの Copilot harness セッションが、戻ってきたら自動で続きから動きます。
 
 - 確認や質問で**入力待ちのセッションは、自動では続きません**（再起動前に警告が出る）
+- 設定は3択で、既定は **`afterRestart`**（更新などで VS Code 自身が再起動したときだけ再開。終了したときは再開しない）
 - `afterShutdown` にすると、VS Code を終了したあとも再開する
 - `off` で無効にできる
+
+![設定画面で chat.agentHost.resumeSessionsAfterRestart を検索した画面。afterRestart（既定）・afterShutdown・off の3つの選択肢が赤枠で示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-release-summary/images/setting-01-resume-sessions.png)
+
+ちなみに、この設定には Experimental のバッジが付いていました。
 
 「更新したいけど、エージェントが動いてるから待つ」がなくなるのは、地味にうれしいです！
 
@@ -90,10 +99,14 @@ Agents ウィンドウの1つのセッションに、複数のローカルフォ
 
 | 機能 | 設定 | 条件・注意 |
 | ---- | ---- | ---------- |
-| BYOK モデルの共有 | `chat.agentHost.byokModels.directEndpoints.enabled` | ホストが**直接**プロバイダーのエンドポイントを呼ぶ。キーはホストのメモリ上だけ。**公開 HTTPS** でホストから届くモデルのみ（`localhost` の Ollama などはローカルセッション専用） |
-| モデルルーターの共有 | `chat.copilot.modelRouter.enabled` | モデルピッカーの **Routers** タブに出る。ルーティングはリモートホスト上で行うので、**そのホストにあるモデルだけ**使える。ホストに接続した人は、**共有したルーター設定を読める** |
+| BYOK モデルの共有 | `chat.agentHost.byokModels.directEndpoints.enabled`（Experimental・Advanced。前提として `chat.agentHost.byokModels.enabled` が必要） | ホストが**直接**プロバイダーのエンドポイントを呼ぶ。キーはホストのメモリ上だけ。**公開 HTTPS** でホストから届くモデルのみ（`localhost` の Ollama などはローカルセッション専用）。モデルのオプションやリクエストヘッダーなど、**認証情報を含みうる設定を持つモデルは、この方式の対象外**（従来どおりの動き） |
+| モデルルーターの共有 | `chat.copilot.modelRouter.enabled`（Preview・Advanced） | モデルピッカーの **Routers** タブに出る。ルーティングはリモートホスト上で行うので、**そのホストにあるモデルだけ**使える。ホストに接続した人は、**共有したルーター設定を読める** |
 
-対象は、SSH・開発トンネル・WSL で直接つないだホストです。GitHub environment として共有した PC は、自分のルーターを受け取らず、その PC に保存されたルーターを出します。
+![設定画面で chat.agentHost.byokModels.directEndpoints.enabled を検索した画面。Experimental と Advanced のバッジと、説明文が表示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-release-summary/images/setting-03-byok-direct-endpoints.png)
+
+![設定画面で chat.copilot.modelRouter.enabled を検索した画面。Preview と Advanced のバッジと、リモートのエージェントホストにも登録される旨の説明文が表示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-release-summary/images/setting-04-model-router.png)
+
+対象は、SSH・開発トンネル・WSL で直接つないだホストです（ルーターの設定画面の説明文には、Dev Container も挙がっていました）。GitHub environment として共有した PC は、自分のルーターを受け取らず、その PC に保存されたルーターを出します。
 
 ## 2. スマホ・Web で続きをやる（Experimental）
 
@@ -102,7 +115,9 @@ Agents ウィンドウの1つのセッションに、複数のローカルフォ
 - **Web**: ブラウザの Agents ウィンドウで開く
 - **Mobile**: 表示された **QR コードを読んで、GitHub Mobile で続きを開く**
 
-席を離れたときに、進捗を見たり、エージェントの質問に答えたりする用途です。対象は、Cloud セッション、GitHub environment として共有した PC のセッション、ローカルセッション（必要なら、PC を GitHub environment として共有するよう案内される）です。**開発トンネル経由のセッションは、Web のみ**でモバイルは対象外です。
+席を離れたときに、進捗を見たり、エージェントの質問に答えたりする用途です。対象は、Cloud セッション、GitHub environment として共有した PC のセッション、ローカルセッション（必要なら、PC を GitHub environment として共有するよう案内される）です。**開発トンネル経由のセッションは、Web のみ**でモバイルは対象外です。設定の説明文によると、セッションのコンテキストメニューと More Actions に加えて、**最後の応答のツールバー**からも選べます。
+
+![設定画面で chat.agentHost.openOnWebAndMobile.enabled を検索した画面。Experimental のバッジと、Web と GitHub Mobile で続けられる旨の説明文が表示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-release-summary/images/setting-05-open-on-web-mobile.png)
 
 ### 海外の情報：他ツールの「スマホから見守る」体験
 
