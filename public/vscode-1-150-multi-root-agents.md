@@ -186,7 +186,7 @@ Git リポジトリのセッションでは、入力欄の上の分離ドロッ�
 
 **New Worktree for All Folders** は、`sessions.workspaces.enabled` が必要で、単独のリポジトリを選んでいるときは出ません。ベースブランチを選べるのは、**既定フォルダーだけ**です。
 
-![frontend、backend、docs を入れたワークスペースの分離ドロップダウンに、Branch、New Worktree、New Worktree for All Folders が並んでいる画面](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-multi-root-agents/images/demo-06-isolation-dropdown.png)
+![frontend、backend、docs を入れたワークスペースの分離ドロップダウン。Branch、New Worktree、New Worktree for All Folders が並び、New Worktree for All Folders が赤枠で示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-multi-root-agents/images/demo-06-isolation-all-folders.png)
 
 ![New Worktree のセッションで、backend を編集する直前に Move to a New Worktree? の確認が出ている画面。Skip が赤枠で示されている](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/vscode-1-150-multi-root-agents/images/demo-07-move-to-new-worktree.png)
 
