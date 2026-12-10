@@ -7,7 +7,7 @@ tags:
   - Git
   - worktree
 private: false
-updated_at: '2026-12-10T21:05:32+09:00'
+updated_at: '2026-12-10T21:11:29+09:00'
 id: ca12683828ddf30ae4db
 organization_url_name: mspjp
 slide: false
@@ -168,8 +168,6 @@ VS Code 1.150 で、Agents ウィンドウの1つのセッションに、**複�
 
 :::note warn
 公式ドキュメントによると、Changes の **Commit** は `git commit --no-verify` を使うので、`pre-commit` と `commit-msg` のフックは**実行されません**。Create PR からのコミットも同じです。複数リポジトリを一気にコミットする前に、各リポジトリでテストや lint を手元で通しておくのが安全です。
-
-（手元では、ターミナルの `git commit` がフックで止まることまでは見ましたが、Changes の Commit でフックが飛ぶかは、まだ確認できていません。）
 :::
 
 ### 分け方は3種類
