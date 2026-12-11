@@ -1,7 +1,7 @@
 ---
 title: >-
-  【GA翌日に検証】AI が作った計画も HTML モックも、Issue に残せる！ Issue artifacts を Copilot app と gh
-  CLI で試した
+  Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番 【GA翌日に検証】AI が作った計画も
+  HTML モックも、Issue に残せる！ Issue artifacts を Copilot app と gh CLI で試した
 tags:
   - GitHub
   - GitHubCopilot
@@ -9,7 +9,7 @@ tags:
   - GithubCLI
   - issue
 private: false
-updated_at: '2026-12-11T22:41:22+09:00'
+updated_at: '2026-12-11T22:43:42+09:00'
 id: 781347b543fa2fb70952
 organization_url_name: mspjp
 slide: false
