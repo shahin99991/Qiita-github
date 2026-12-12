@@ -7,8 +7,8 @@ tags:
   - SecretScanning
   - GitHubAdvancedSecurity
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-12T23:28:33+09:00'
+id: 8a37b7d038e5a888cca7
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
