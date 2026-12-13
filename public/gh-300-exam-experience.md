@@ -4,10 +4,10 @@ tags:
   - GitHubCopilot
   - GitHub
   - 資格
-  - 勉強法
+  - Udemy
   - GH-300
 private: false
-updated_at: '2026-12-13T23:16:27+09:00'
+updated_at: '2026-12-13T23:21:50+09:00'
 id: d9e25f8342ecf3c2817d
 organization_url_name: mspjp
 slide: false
@@ -17,6 +17,21 @@ agreed_posting_campaign_term: false
 ---
 
 ## はじめに
+
+GitHub Copilot を毎日なにかしら触っているShahinです！
+
+この記事は、次の2つの Advent Calendar 2026 に参加しています。
+
+- 13日目: [VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/vscode-copilot-github-devops)
+- 14日目: [IT資格学習のリアルをシェアしよう！by Udemy Advent Calendar 2026](https://qiita.com/advent-calendar/2026/udemy)
+
+Udemy のカレンダーでは、学習に使った Udemy 講座を紹介する記事を募集しています。この記事でも、使った講座のタイトル・URL・役に立った理由を後半で紹介しています。
+
+:::note
+この記事が少しでも参考になったら、**ぜひいいね・共有**をお願いします。
+間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！
+また、年内に X のフォロワー 1,500 人を目指しています！よければ [@code_shahin](https://x.com/code_shahin) のフォローもお願いします。
+:::
 
 2026年11月16日、GH-300（GitHub Copilot）に合格しました（得点：857/700）。
 
