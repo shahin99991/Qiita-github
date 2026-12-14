@@ -1,0 +1,2 @@
+Title: Production login fails for all users after v2.4.1 deploy
+Body: Since the 14:00 deploy, every login attempt returns HTTP 500. Checkout is also blocked for customers. We are losing orders right now. Rollback has not been attempted yet.

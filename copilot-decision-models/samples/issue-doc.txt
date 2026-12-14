@@ -1,0 +1,2 @@
+Title: Typo in README installation section
+Body: "instal" should be "install" in the second paragraph. No functional impact.

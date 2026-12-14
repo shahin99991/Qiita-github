@@ -1,0 +1,2 @@
+Title: Export to CSV sometimes drops the last row
+Body: A few customers reported that the last line is missing from exported CSV files. I could only reproduce it once with a file over 10k rows. Not sure if it's the exporter or their spreadsheet app.
