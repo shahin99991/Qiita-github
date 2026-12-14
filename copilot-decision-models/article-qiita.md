@@ -1,5 +1,7 @@
 ---
-title: チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した
+title: >-
+  チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK
+  で試した
 tags:
   - GitHubCopilot
   - CopilotCLI
@@ -7,8 +9,8 @@ tags:
   - AIエージェント
   - LLM
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-14T22:17:31+09:00'
+id: 2f1bf910d091792cb255
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
