@@ -20,7 +20,15 @@ agreed_posting_campaign_term: false
 
 来年はAzureの発信を頑張りたいロホマン シャヒンです(^▽^)
 
-今年1年の Azure アップデートを、前半と後半に分けて振り返るシリーズの**後半編（7〜12月）**です。前半編では、SRE Agent GA、Agent Framework 1.0、Build 2026 の発表を中心にまとめました。
+今年1年の Azure アップデートを、前半と後半に分けて振り返るシリーズの**後半編（7〜12月）**です。
+
+:::note info
+今年1年の Azure アップデートを、**前半と後半の2本に分けて**まとめました。
+- 前半（1〜6月）：[2026年 Azure 前半（1〜6月）アップデートまとめ](https://qiita.com/shahin0809/items/f56bb06b9c876fb4c4bb)（SRE Agent GA、Agent Framework 1.0、Build 2026 など）
+- 後半（7〜12月）：この記事
+
+前半を読んでいない方は、[前半はこちら](https://qiita.com/shahin0809/items/f56bb06b9c876fb4c4bb)から読むと流れがつかみやすいです。
+:::
 
 後半は、**9月の GPT-6 系モデル、10月の Azure MCP Server 3.0、11月の Ignite 2026** と、大きな山がいくつもありました。さらに、2027年に向けた**リタイアの告知**もどんどん増えています。この記事では、話題になったものと、棚卸しが必要なものを、月ごとに整理しました。
 
@@ -48,8 +56,6 @@ agreed_posting_campaign_term: false
 | Azure Catalyst（旧 Azure Migrate） | 11月 | 🧪 構成要素は混在 |
 | Defender の ISOC（SIEM 統合） | 9月発表 → 11月 | ⚠️ コアは GA、完全な SIEM 機能は Preview |
 | AKS の Agent Sandbox / Agent Grid | 11月 | 🧪 Public Preview |
-
-**対象**: Azure で開発・運用している人、2027年に向けて棚卸しをしたい人。
 
 ## 後半を3つのテーマで見る
 
@@ -84,7 +90,7 @@ agreed_posting_campaign_term: false
 
 ### そのほかの9月
 
-- **Container Apps Express が GA**：前半編で Preview として書いたものです。環境の設定なしで、すぐデプロイできます
+- **Container Apps Express が GA**：[前半編](https://qiita.com/shahin0809/items/f56bb06b9c876fb4c4bb)で Preview として書いたものです。環境の設定なしで、すぐデプロイできます
 - **Azure Copilot Troubleshooting Agent が GA**：Azure Copilot と「サポート + トラブルシューティング」から、障害調査に使えます
 - **Foundry の Routines / Tool Search が GA**
 - **Defender の ISOC を発表（9/23）**：SIEM と XDR を Defender に寄せる話。詳しくは、11月のところで書きます

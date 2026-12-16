@@ -18,7 +18,15 @@ agreed_posting_campaign_term: false
 
 ## はじめに
 
-2026年も終わりが見えてきたので、**この1年の Azure アップデートを、前半（1〜6月）と後半（7〜12月）に分けて**振り返ることにしました。この記事は**前半編**です。
+2026年も終わりが見えてきたので、**この1年の Azure アップデートを、前半（1〜6月）と後半（7〜12月）に分けて**振り返ることにしました。この記事は**前半編（1〜6月）**です。
+
+:::note info
+今年1年の Azure アップデートを、**前半と後半の2本に分けて**まとめました。
+- 前半（1〜6月）：この記事
+- 後半（7〜12月）：[2026年 Azure 後半（7〜12月）アップデートまとめ](https://qiita.com/shahin0809/items/8109cce0f9fed7e4b40a)（Ignite 2026、Azure MCP Server 3.0、2027年に向けた棚卸し）
+
+あわせて読むと、1年の流れがつながって見えます。
+:::
 
 正直なところ、Azure のアップデートは量が多すぎて、追いかけているつもりでも「あれ、あれっていつ GA したんだっけ？」となりがちです。なので、話題になったものと、知らないと困るもの（期限つきの話）に絞って、月ごとに整理しました。
 
@@ -48,7 +56,6 @@ agreed_posting_campaign_term: false
 | Container Apps Sandboxes / Functions serverless agents | 6月（Build） | 🧪 Preview |
 | Azure HorizonDB | 6月（Build） | 🧪 Public Preview（11月に GA） |
 
-**対象**: Azure で開発・運用している人、AI エージェント基盤を検討している人。後半編は別記事で書きます。
 
 ## 前半を3つのテーマで見る
 
@@ -94,7 +101,7 @@ Semantic Kernel と AutoGen の流れをくむ **Microsoft Agent Framework** が
 
 Copilot や各種エージェントから Azure を操作する入口になる **Azure MCP Server** は、4月に **2.0 の安定版**が出ました。セルフホストのリモート MCP サーバーに対応して、公式の発表では 57 サービス・276 ツールを扱えます。チームで共有する Azure 操作エージェントの基盤を、自前で立てられるようになりました。
 
-ちなみに、この MCP Server は後半に **3.0（破壊的変更あり）** が出ています。そちらは後半編で触れます。
+ちなみに、この MCP Server は後半に **3.0（破壊的変更あり）** が出ています。そちらは[後半編](https://qiita.com/shahin0809/items/8109cce0f9fed7e4b40a)で触れます。
 
 - 出典: [Azure MCP Server 2.0](https://devblogs.microsoft.com/azure-sdk/announcing-azure-mcp-server-2-0-stable-release/)
 
@@ -263,7 +270,7 @@ SOC を運用している人は、Sentinel の延期で「まだ時間がある�
 | Azure HorizonDB（Public Preview） | 11月（Ignite）に GA |
 | Azure Cobalt 200 VM（早期プレビュー） | 11月（Ignite）に GA、14 リージョン |
 
-後半の詳しい話は、次の記事でまとめます。
+後半の詳しい話は、[後半編](https://qiita.com/shahin0809/items/8109cce0f9fed7e4b40a)でまとめています。
 
 ## まとめ
 
