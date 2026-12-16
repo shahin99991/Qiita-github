@@ -7,7 +7,7 @@ tags:
   - アップデート
   - MicrosoftFoundry
 private: false
-updated_at: '2026-12-16T20:25:23+09:00'
+updated_at: '2026-12-16T20:26:37+09:00'
 id: f56bb06b9c876fb4c4bb
 organization_url_name: mspjp
 slide: false
@@ -18,7 +18,7 @@ agreed_posting_campaign_term: false
 
 ## はじめに
 
-2026年も終わりが見えてきたので、**この1年の Azure アップデートを、前半（1〜6月）と後半（7〜12月）に分けて**振り返ることにしました。この記事は**前半編（1〜6月）**です。
+2026年も終わりが見えてきたので、**この1年の Azure アップデートを、前半（1〜6月）と後半（7〜12月）に分けて**振り返ることにしました。この記事は前半編（1〜6月）です。
 
 :::note info
 今年1年の Azure アップデートを、**前半と後半の2本に分けて**まとめました。

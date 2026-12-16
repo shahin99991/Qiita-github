@@ -7,7 +7,7 @@ tags:
   - アップデート
   - MicrosoftFoundry
 private: false
-updated_at: '2026-12-16T20:25:26+09:00'
+updated_at: '2026-12-16T20:32:19+09:00'
 id: 8109cce0f9fed7e4b40a
 organization_url_name: mspjp
 slide: false
@@ -20,7 +20,7 @@ agreed_posting_campaign_term: false
 
 来年はAzureの発信を頑張りたいロホマン シャヒンです(^▽^)
 
-今年1年の Azure アップデートを、前半と後半に分けて振り返るシリーズの**後半編（7〜12月）**です。
+今年1年の Azure アップデートを、前半と後半に分けて振り返るシリーズの後半編（7〜12月）です。
 
 :::note info
 今年1年の Azure アップデートを、**前半と後半の2本に分けて**まとめました。
@@ -273,7 +273,7 @@ Linux の関数アプリなら `linuxFxVersion` に `JAVA|17` のような値が
 - Azure Catalyst は**旧 Azure Migrate**。HorizonDB は **GA**、Terraform 対応も 12/7 に GA
 - Deployment Environments（2027/2/22）、Sentinel（2027/3/31）など、**2027年の期限の棚卸し**を年内に始めておきたい
 
-前半と後半を並べると、**「エージェントを作る」から「エージェントを安全に動かして、運用まで任せる」へ**、話題が移っていった1年でした。来年もはGA になったものから順に、実際に触って検証していきたいです！
+前半と後半を並べると、**「エージェントを作る」から「エージェントを安全に動かして、運用まで任せる」へ**、話題が移っていった1年でした。来年はAzureの検証、発信を頑張りたいです🔥
 
 ## 参考
 
