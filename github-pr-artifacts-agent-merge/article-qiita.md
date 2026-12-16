@@ -7,11 +7,11 @@ tags:
   - GitHubCLI
   - コードレビュー
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-17T00:22:27+09:00'
+id: 9e0bf9daed8d313f064d
 organization_url_name: mspjp
 slide: false
-ignorePublish: true
+ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
