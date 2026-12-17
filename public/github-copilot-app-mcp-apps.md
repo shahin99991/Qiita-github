@@ -1,7 +1,5 @@
 ---
-title: >-
-  GitHub Copilot app の MCP Apps を試す：Excalidraw の図・PR
-  フォーム・自作チャートを会話の中で触って、ハマった点もまとめた
+title: GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った
 tags:
   - GitHubCopilot
   - MCP
@@ -9,7 +7,7 @@ tags:
   - GitHub
   - Excalidraw
 private: false
-updated_at: '2026-12-18T03:21:12+09:00'
+updated_at: '2026-12-18T03:29:51+09:00'
 id: 6262192e6b4788ef0fd4
 organization_url_name: mspjp
 slide: false
@@ -22,7 +20,7 @@ agreed_posting_campaign_term: false
 
 こんにちは！一人アドカレDay18のロホマン シャヒンです！
 
-この記事は、次の Advent Calendar 2026 の18日目です。
+この記事は、次の Advent Calendar 2026 の17日目です。
 
 - [VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026](https://qiita.com/advent-calendar/2026/vscode-copilot-github-devops)
 
