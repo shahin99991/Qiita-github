@@ -1,5 +1,5 @@
 ---
-title: Copilot のクラウドセッションに、自分の skills / custom agents を持ちめるようになった！使い方と設定方法まとめ
+title: Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ
 tags:
   - GitHubCopilot
   - GitHub
@@ -7,8 +7,8 @@ tags:
   - AIエージェント
   - AgentSkills
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-19T01:48:49+09:00'
+id: f24231fe7a023a9d219e
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
