@@ -7,11 +7,11 @@ tags:
   - GitHubCopilot
   - GitHubActions
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-20T03:28:53+09:00'
+id: 4327ce02f7a1b675d1af
 organization_url_name: mspjp
 slide: false
-ignorePublish: true
+ignorePublish: false
 posting_campaign_uuid: null
 agreed_posting_campaign_term: false
 ---
