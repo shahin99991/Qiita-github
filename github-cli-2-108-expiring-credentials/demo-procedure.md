@@ -263,7 +263,7 @@ gh auth login --scopes project
 
 **期待**: ログインの完了メッセージに、`✓ Received expiring refreshable token` が出る。続けて `✓ Logged in as <アカウント名>`。
 
-📸 **demo-06-authorize-page.png**（ブラウザーの承認ページ。IP アドレスを伏せる）と **demo-07-login-received-expiring.png**
+📸 **demo-06-authorize-page-v2.png**（ブラウザーの承認ページ。IP アドレスと組織名を伏せる）と **demo-07-login-received-expiring.png**
 
 - デバイスコード（`XXXX-XXXX`）の行は、塗りつぶす
 - `Received expiring refreshable token` の行が、はっきり読めるように
@@ -459,7 +459,7 @@ unset GH_CONFIG_DIR
 | `demo-03-login-help-and-config.png` | パート 2 | 2.108 で変わったこと | なし |
 | `demo-04-logout.png` | パート 3 | Step 2 | なし |
 | `demo-05-login-prompts.png` | パート 4 | Step 3 | **ワンタイムコードを塗りつぶし** |
-| `demo-06-authorize-page.png` | パート 4（ブラウザー） | Step 3 | **IP アドレス 2 か所を塗りつぶし** |
+| `demo-06-authorize-page-v2.png` | パート 4（ブラウザー） | Step 3 | **IP アドレス 2 か所と、Organization access の組織名・アイコンを塗りつぶし**（Qiita の画像キャッシュを避けるため `-v2`） |
 | `demo-07-login-received-expiring.png` | パート 4 | Step 3 | なし |
 | `demo-08-status-expiring.png` | パート 5 | Step 4 | 上のコマンド行を切り取り |
 | `demo-09-status-json.png` | パート 5 | Step 4 | 上端の欠けた行を切り取り |
@@ -516,7 +516,7 @@ unset GH_CONFIG_DIR
 ## 公開前チェックリスト
 
 - [x] `images/demo-00〜13` を撮った（パート 8 の `demo-14` は、翌日）
-- [x] 画像に、トークン・デバイスコード・IP アドレスが写っていない（`demo-05` と `demo-06` は塗りつぶし済み）
+- [x] 画像に、トークン・デバイスコード・IP アドレスが写っていない（`demo-05` と `demo-06-v2` は塗りつぶし済み）
 - [x] 未マスクの元画像は `images/_original/`（`.gitignore` 済み）。**push しない**
 - [x] 記録表を埋めて、記事に反映した（#13 を除く）
 - [ ] パート 8 の結果を記事に追記した（または、その節を外した）

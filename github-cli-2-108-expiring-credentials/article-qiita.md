@@ -222,7 +222,7 @@ gh auth login --scopes project
 
 ブラウザーの承認ページでは、**`wants to access your <アカウント名> account` の名前を確認**します。ブラウザーで別のアカウントにログインしていると、そのアカウントで認証してしまいます。手元の「Existing access」には、`--scopes project` に対応する `Full control of projects` も並んでいました。
 
-![Authorize GitHub CLI の承認ページ。srohoman-bot のアカウントへのアクセスを承認する（IP アドレスは伏せています）](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/github-cli-2-108-expiring-credentials/images/demo-06-authorize-page.png)
+![Authorize GitHub CLI の承認ページ。srohoman-bot のアカウントへのアクセスを承認する（IP アドレスと組織名は伏せています）](https://raw.githubusercontent.com/shahin99991/Qiita-github/main/github-cli-2-108-expiring-credentials/images/demo-06-authorize-page-v2.png)
 
 承認すると、ターミナルに戻ります。
 
