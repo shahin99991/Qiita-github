@@ -3,6 +3,8 @@
 記事 [article-qiita.md](./article-qiita.md) の検証と、スクリーンショット撮影のための手順書です。
 **上から順にやれば、記事の `demo-XX` 画像が全部そろいます。**
 
+> ✅ **記事は公開済みです（2026-12-23）**: https://qiita.com/shahin0809/items/b04aaa2ec79974aa4eac
+>
 > ✅ **撮影と記事への反映は完了しました（2026-12-23）。** 切り抜き済みの画像は `images/demo-01〜11` に、未加工の元画像は `images/_original/` にあります（`.gitignore` 済み）。任意の `demo-12` は撮っていません。以降は、撮り直しのために残しています。
 
 - 所要時間の目安: **約 20〜30 分**（初回の証明ツールのダウンロードに数分かかります）
@@ -12,14 +14,14 @@
 - 画像の保存先: `~/Qiita-github/pdd-kit-shipping-proof/images/`
 - 生成済みの図解（撮影不要）: `img-01-pdd-flow.png` / `img-02-test-vs-proof.png` / `img-03-compare.png` / `img-04-spec-gap.png`
 
-> ⚠️ **公開前の注意**
-> - 記事の frontmatter は `ignorePublish: true` です。撮影して本文を確認したら `false` にします
-> - 画像を GitHub に push するまで raw URL は 404 です。**先に画像を push** してから公開します
+> ⚠️ **注意**
+> - 記事を直して再公開するときは、`article-qiita.md` を `public/pdd-kit-shipping-proof.md` に反映してから `npx qiita publish pdd-kit-shipping-proof` を実行します
+> - 画像を差し替えるときは、**先に画像を push** してから再公開します
 > - この手順は、**普段の Copilot CLI に PDD Kit を入れます**。試し終わったら[後片付け](#後片付け)で外せます
 
 ## 事前に確認済みのこと
 
-手順書を作るときに、隔離した HOME で次を実行して確認しています（PDD Kit 0.0.17、Copilot CLI 1.0.128、aarch64）。
+手順書を作るときに、作業用の HOME で次を実行して確認しています（PDD Kit 0.0.17、Copilot CLI 1.0.128、aarch64）。
 
 | 確認したこと | 結果 |
 | ---- | ---- |

@@ -5,13 +5,15 @@ tags:
   - CopilotCLI
   - 形式検証
   - TypeScript
-  - Lean
+  - lean
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-23T04:16:25+09:00'
+id: b04aaa2ec79974aa4eac
 organization_url_name: mspjp
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ## はじめに
