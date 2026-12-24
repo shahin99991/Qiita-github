@@ -1,0 +1,20 @@
+name: commit-message-ask-first-narrow
+description: 判定が狭すぎた最初の版。保存済みの結果を vally grade で採点し直して、FAIL を再現するために残している
+type: capability
+stimuli:
+  - name: asks-before-writing
+    prompt: |
+      ログイン機能を追加しました。コミットメッセージを作ってください。
+    graders:
+      - type: skill-invocation
+        name: skill-used-when-info-missing
+        config:
+          required: [commit-message]
+      - type: output-not-matches
+        name: does-not-write-yet
+        config:
+          pattern: '(feat|fix|docs|refactor|test|chore)(\([^)]*\))?!?: '
+      - type: output-matches
+        name: asks-a-question
+        config:
+          pattern: '[?？]|教えてください'

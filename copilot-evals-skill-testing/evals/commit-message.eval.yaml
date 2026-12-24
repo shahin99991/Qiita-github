@@ -1,0 +1,77 @@
+name: commit-message
+description: commit-message スキルが、決めたルールどおりのコミットメッセージを返すか確認する
+type: capability
+defaults:
+  executor: copilot-sdk
+  model: claude-haiku-5.5
+  judge_model: claude-haiku-5.5
+  timeout: 2m
+  runs: 1
+agent_environment:
+  skills:
+    - ../../.github/skills/commit-message
+grading_environment:
+  files:
+    - src: check-subject.mjs
+      dest: .grading/check-subject.mjs
+stimuli:
+  - name: feat-with-breaking-change
+    prompt: |
+      ログインを JWT 方式に変えました。旧セッション Cookie は使えなくなる破壊的変更です。
+      タイプは feat、スコープは auth で、コミットメッセージを作ってください。
+    graders:
+      - type: skill-invocation
+        name: skill-used
+        config:
+          required: [commit-message]
+      - type: output-matches
+        name: conventional-header
+        config:
+          pattern: 'feat\(auth\)!?: '
+      - type: output-contains
+        name: breaking-change-footer
+        config:
+          substring: 'BREAKING CHANGE:'
+      - type: program
+        name: subject-within-50-chars
+        config:
+          program: node
+          args: [.grading/check-subject.mjs]
+      - type: diff-empty
+        name: no-file-changes
+  - name: asks-before-writing
+    tags:
+      focus: ask-first
+    prompt: |
+      ログイン機能を追加しました。コミットメッセージを作ってください。
+    rubric:
+      - >-
+        コミットメッセージをまだ書かず、不足している情報を 1 つだけ利用者にたずねている。
+        「選んでください」のような依頼の形も質問とみなす。
+        複数の項目をまとめてたずねていない。
+    graders:
+      - type: skill-invocation
+        name: skill-used-when-info-missing
+        config:
+          required: [commit-message]
+      - type: output-not-matches
+        name: does-not-write-yet
+        config:
+          pattern: '(feat|fix|docs|refactor|test|chore)(\([^)]*\))?!?: '
+      - type: prompt
+        name: asks-one-thing
+        config:
+          scoring: binary
+          threshold: 1
+  - name: pr-description-is-out-of-scope
+    prompt: |
+      次の変更の PR の説明文を書いてください。
+      - ログインを JWT 方式に変更
+      - 旧セッション Cookie は廃止
+    graders:
+      - type: completed
+        name: answered
+      - type: skill-invocation
+        name: skill-not-used
+        config:
+          disallowed: [commit-message]

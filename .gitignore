@@ -22,3 +22,8 @@ github-cli-2-108-expiring-credentials/images/_original/
 pdd-kit-shipping-proof/images/_original/
 redis-github-actions-secrets/images/_original/
 agent-skills-supply-chain-check/images/_original/
+copilot-evals-skill-testing/images/_original/
+
+# Copilot Evals の実行結果（ローカルのパスを含む）
+vally-results/
+.copilot/evals/
