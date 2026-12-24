@@ -7,8 +7,8 @@ tags:
   - AIエージェント
   - GitHubCLI
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-24T13:50:01+09:00'
+id: 42973bdf4a589a425672
 organization_url_name: mspjp
 slide: false
 ignorePublish: false

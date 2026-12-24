@@ -226,8 +226,9 @@ rm -f /tmp/lc-kit.csv /tmp/lc-repos.txt /tmp/my-sources.txt
 
 - [x] `demo-01`〜`demo-07` を `images/` に、上の名前で保存した
 - [x] 画像に、ユーザー名（Windows）、メールアドレス、トークンが写っていない
-- [ ] 画像を commit して GitHub に push した（push するまで raw URL は 404）
-- [ ] [JFrog の記事](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)に、12/23 より新しい更新がないか確認した（件数と表を直す）
-- [ ] **アドカレの日付**: この記事と [Redis の下書き](../redis-github-actions-secrets/article-qiita.md) は、どちらも「23日目」になっています。どちらかの番号を直す
-- [ ] 記事の frontmatter の `ignorePublish` を `false` にした
+- [x] 画像を commit して GitHub に push した（push するまで raw URL は 404）
+- [x] [JFrog の記事](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)に、12/23 より新しい更新がないか確認した（件数と表を直す）
+- [ ] **アドカレの日付**: この記事と [Redis の下書き](../redis-github-actions-secrets/article-qiita.md) は、どちらも「23日目」になっています。Redis 側の番号を直す
+- [x] 記事の frontmatter の `ignorePublish` を `false` にした
+- [x] Qiita に公開した（<https://qiita.com/shahin0809/items/42973bdf4a589a425672>、2026-12-24）
 - [ ] 公開後、アドカレ 23 日目の枠に記事の URL を登録した
