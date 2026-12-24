@@ -1,5 +1,5 @@
 ---
-title: Copilot Evals で自作スキルを採点したら、同じ eval が FAIL・FAIL・合格になった
+title: GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする
 tags:
   - GitHubCopilot
   - AgentSkills
@@ -7,7 +7,7 @@ tags:
   - テスト
   - AIエージェント
 private: false
-updated_at: '2026-12-24T22:51:01+09:00'
+updated_at: '2026-12-24T23:00:12+09:00'
 id: 662f4ddafac261257a78
 organization_url_name: mspjp
 slide: false
