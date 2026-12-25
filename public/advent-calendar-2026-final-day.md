@@ -7,7 +7,7 @@ tags:
   - Azure
   - ポエム
 private: false
-updated_at: '2026-12-25T22:44:16+09:00'
+updated_at: '2026-12-25T23:04:21+09:00'
 id: c699a9bdd69c1b6e5960
 organization_url_name: mspjp
 slide: false
@@ -75,7 +75,7 @@ YonaYona で、やまぱん！さんの「[非開発者向け GitHub Copilot 入
 
 ーーーーーーーーー
 
-色々質問させてもらったり色々お話させていただいています
+色々質問させてもらったり色々お話させていただいたり良くしてもらっています
 いつも本当にありがとうございます！！
 
 ## JAZUG で資格の道しるべをもらった話
@@ -106,6 +106,8 @@ AZ-900 を取得していた私は、Ota Kazuki さんと Ago Yoshitomo さん�
 
 先輩たちが培ってきた歴史あるものを、これからも引き継いでいきたいです！
 
+MS Tech Camp の運営も引き継がせてもらい、[MS Tech Camp #26 GitHubを学ぼう](https://mspjp.connpass.com/event/412037/)を開催しました！ゲストとして [Songmu さん](https://x.com/songmu)、[マキさん](https://x.com/yuma_prog)、[やまぱん！さん](https://x.com/mmskats)に登壇していただいた GitHub の勉強会です。130人と多くの方に来ていただいて、とても良い回になりました！ありがとうございました！
+
 「Student Ambassador って何？」という人は、こちらの記事をどうぞ。
 
 - [Microsoft Student Ambassadorsとは？ なり方を画面つきで解説！](https://qiita.com/shahin0809/items/2365fbcb09411bb3e51c)
@@ -134,7 +136,7 @@ AZ-900 を取得していた私は、Ota Kazuki さんと Ago Yoshitomo さん�
 
 [MS Tech Camp #26](https://mspjp.connpass.com/event/412037/) で、マキさんが[コミュニティの歩き方](https://www.docswell.com/s/yuma/ZX28RR-2026-12-09-mstechcampjp)を話してくれました。本当に、コミュニティに少しでも興味があるなら、一度参加してみてください！
 
-「どこに行けばいいか分からない」という人向けに、コミュニティを並べておきます。調べながら書きましたので追記していきますｍ（ ）ｍ
+「どこに行けばいいか分からない」という人向けに、コミュニティをいくつかしょうかいさせていただきます！調べながら書きましたので追記していきますｍ（ ）ｍ
 
 - [YonaYona Azure Club](https://yonayona.connpass.com/): 夜開催がメインで、初心者も参加しやすい雰囲気です
 - [GitHub Copilot User Group Japan](https://gh-cug.connpass.com/): 私も運営している GitHub Copilot のコミュニティです。聞くだけ参加も歓迎です
@@ -151,6 +153,7 @@ AZ-900 を取得していた私は、Ota Kazuki さんと Ago Yoshitomo さん�
 - [Microsoft Copilot Studio User Group](https://mcsug.connpass.com/): Copilot Studio を中心に、AI エージェントやチャットボットの開発を学び合うコミュニティです
 
 ## 最後に
+記事で上げた方以外にもたくさんの人にお世話になりました！どうもありがとうございました！
 
 - 2026年は、コミュニティでたくさんの Give と機会をもらった1年でした
 - 「アウトプットが大事」という教えが、記事、Gh-CUG、登壇へとつながりました
