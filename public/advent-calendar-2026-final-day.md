@@ -7,7 +7,7 @@ tags:
   - Azure
   - ポエム
 private: false
-updated_at: '2026-12-25T23:04:21+09:00'
+updated_at: '2026-12-25T23:11:15+09:00'
 id: c699a9bdd69c1b6e5960
 organization_url_name: mspjp
 slide: false
@@ -136,7 +136,7 @@ MS Tech Camp の運営も引き継がせてもらい、[MS Tech Camp #26 GitHub�
 
 [MS Tech Camp #26](https://mspjp.connpass.com/event/412037/) で、マキさんが[コミュニティの歩き方](https://www.docswell.com/s/yuma/ZX28RR-2026-12-09-mstechcampjp)を話してくれました。本当に、コミュニティに少しでも興味があるなら、一度参加してみてください！
 
-「どこに行けばいいか分からない」という人向けに、コミュニティをいくつかしょうかいさせていただきます！調べながら書きましたので追記していきますｍ（ ）ｍ
+「どこに行けばいいか分からない」という人向けに、コミュニティをいくつか紹介させていただきます！調べながら書きましたので追記していきますｍ（ ）ｍ
 
 - [YonaYona Azure Club](https://yonayona.connpass.com/): 夜開催がメインで、初心者も参加しやすい雰囲気です
 - [GitHub Copilot User Group Japan](https://gh-cug.connpass.com/): 私も運営している GitHub Copilot のコミュニティです。聞くだけ参加も歓迎です
@@ -153,7 +153,7 @@ MS Tech Camp の運営も引き継がせてもらい、[MS Tech Camp #26 GitHub�
 - [Microsoft Copilot Studio User Group](https://mcsug.connpass.com/): Copilot Studio を中心に、AI エージェントやチャットボットの開発を学び合うコミュニティです
 
 ## 最後に
-記事で上げた方以外にもたくさんの人にお世話になりました！どうもありがとうございました！
+記事で挙げた方以外にもたくさんの人にお世話になりました！どうもありがとうございました！
 
 - 2026年は、コミュニティでたくさんの Give と機会をもらった1年でした
 - 「アウトプットが大事」という教えが、記事、Gh-CUG、登壇へとつながりました
