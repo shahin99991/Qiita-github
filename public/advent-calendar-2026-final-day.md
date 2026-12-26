@@ -7,7 +7,7 @@ tags:
   - Azure
   - ポエム
 private: false
-updated_at: '2026-12-25T23:11:15+09:00'
+updated_at: '2026-12-26T09:32:06+09:00'
 id: c699a9bdd69c1b6e5960
 organization_url_name: mspjp
 slide: false
@@ -72,6 +72,11 @@ YonaYona で、やまぱん！さんの「[非開発者向け GitHub Copilot 入
 立ち上げから運営まで経験させていただき、自分がホストになって回を開くこともできました。Gh-CUG と一緒にどんどん GitHub Copilot にハマって、コミュニティと一緒に成長してきた実感があります。
 
 やまぱん！さんには、審査制の Azure コミュニティ「AzPoC」にも推薦していただき、今は参加させてもらっています。つよつよな方ばかりなので、たくさん吸収して Azure もガチ勢になっていきます🔥
+
+さらに、やまぱん！さんが著者のひとりでもある「読んでつなげる GitHub」シリーズも献本していただきました！本当にありがとうございます📚
+
+- [読んでつなげる GitHub（GH-900 対応）](https://book.mynavi.jp/product_detail/id=152335)
+- [読んでつなげる GitHub Copilot（GH-300 対応）](https://book.mynavi.jp/ec/products/detail/id=153282)
 
 ーーーーーーーーー
 
